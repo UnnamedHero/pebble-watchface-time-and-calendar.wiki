@@ -1,4 +1,4 @@
-# Welcome to the **pebble-watchface-time-and-calendar** wiki!
+# Welcome to the **pebble-watchface-time-and-calendar** FAQ!
 
 ***
 
