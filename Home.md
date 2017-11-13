@@ -1,7 +1,7 @@
 # Welcome to the **pebble-watchface-time-and-calendar** FAQ!
 
 ***
-[Читать на русском](https://github.com/UnnamedHero/pebble-watchface-time-and-calendar/wiki/ru:Home)
+[[Читать на русском]](https://github.com/UnnamedHero/pebble-watchface-time-and-calendar/wiki/ru:Home)
 
 ***
 
