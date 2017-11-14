@@ -160,7 +160,7 @@ Choose your favourite weather units. Available options are:
    * Fahrenheit
    * Celsius
    * Kelvin<br>
-_Default_ is 'Celsius'
+_Default is 'Celsius'_
 
 * <a id="forecast-type"></a>**Forecast type**
 You can choose forecast type or disable forecast at all. Available options are:
