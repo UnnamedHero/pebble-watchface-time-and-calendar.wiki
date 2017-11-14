@@ -2,7 +2,7 @@
 Here you can get info about watchface settings.
 
 ***
-[[Читать на русском]](https://github.com/UnnamedHero/pebble-watchface-time-and-calendar/wiki/ru:Home)
+[ [[Читать на русском|ru:settings]] ]
 ***
 ## Table of contents
 * [Inteface Settings](#interface-settings)
