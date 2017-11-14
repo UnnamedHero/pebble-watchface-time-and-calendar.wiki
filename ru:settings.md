@@ -41,158 +41,161 @@
    * [Вибрировать при потере связи с телефоном](#vibe-disconnect)
    * [Периодическая вибрация](#vibe-periodic)
 
-## <a id="interface-settings"></a>Interface settings
+## <a id="interface-settings"></a>Настройки внешнего вида
 
-* <a id="background-color"></a>**Background color**<br>
-Backgroud color setting allow to set background color.<br>_Default is black_.
+* <a id="background-color"></a>**Цвет фона**<br>
+Данная настройка позволяет установить цвет фона циферблата<br>_По-умолчанию: чёрный цвет_
+* <a id="font-color"></a>**Цвет шрифтаr**<br>
+Данная настройка позволяет установить цвет всех отрисовываемых элементов - шрифты, значки, линии. Просветлённые
+ и Гуру могут выставить одинаковый цвет для фона и шрифтов.<br>_По-умолчанию: белый цвет_.
 
-* <a id="font-color"></a>**Font color**<br>
-Font color settings allow to set color to every drawn element - fonts, signes, lines. Gurus of meditation can choose same color for Background and Font.<br>_Default is white_.
-
-* <a id="pebble-shake"></a>**Action on Pebble shake**<br>
-Accelerometer is the only way to register actions from users for watchfaces. You can shake your watch and see weather forecast (if enabled in settings below), or show seconds, or choose no reaction at all. Shake your watch again to return to a previous state.<br>_Default is 'do nothong'_.
+* <a id="pebble-shake"></a>**Действие на встряхивание часами**<br>
+Встряхивание часами - это единственный способ взаимодействия пользователя и циферблата. Путём встряхивания  можно переключаться между показом времени и показом прогноза погоды, либо включать отображение секунд. Или вообще отключить реакцию на встряхивания. Для  возврата к предыдущему состоянию достаточно ещё раз потрясти часами.<br>_По-умолчанию 'ничего не делать'_.
 
 * <a id="shake-twice"></a>**Shake several times to perform action**<br>
-Accelerometer is quite sensitive, and this may cause accidental action triggering. Enable this option, and you must shake your watch two or three times to perform action. I'm usually shake my watch once, wait one second and shake again. Shake your watch again once to return to a previous state.<br>_Default is disables_.
+Акселерометр в часах достаточно чувствительный и это становиться причиной 'ложных срабатываний'. Включите данную опцию и вам придётся постараться, чтобы посмотреть прогноз. Шутка. Достаточно потрясти часами, подождать около секунды и потрясти ещё раз. Если ничего не вышло, потрясите ещё раз. У меня обычно получается. Для возврата к предыдущему состоянию достаточно потрясти часами ещё раз.
+<br>_По-умолчанию выключено._.
 
-## Date and time settings<a id="date-and-time-settings"></a>
-* <a id="clock-format"></a>**Clock format**<br>
-Choose time between 12h format(_AM/PM format_) and 24h format, or use your Pebble watch settings.<br>
-_Default is 'Use watch settings'_
+## <a id="date-and-time-settings"></a>Настройка даты и времени
+* <a id="clock-format"></a>**Настройка отображения времени**<br>
+Выберите формат отображения времени - 12-часовой формат, 24-часовой формат, или использовать настройки формата на самих часах.<br>
+_По-умолчанию 'Использовать настройки Pebble'_
 
-* <a id="time-font"></a>**Time Font**<br>
-Choose time font. Options are 'Normal font' and 'Digital font'.<br>
-_Default is 'Normal font'_
+* <a id="time-font"></a>**Шрифт для отображения времени**<br>
+Выберите шрифт для отображения времени. На выбор обычный шрифт и как в старых электронных часах.<br>
+_По-умолчанию 'Обычный'_
 
-* <a id="seconds-show-for"></a>**Seconds are shown for, in seconds**<br>
-Choose autohide timeout for seconds. Or you can choose to switch back to previous state by shaking your watch one time.<br>
-_You can't change this option if [_Action on Pebble shake_](#pebble-shake) is not set to 'Show seconds'_<br>
-_Default is '15 seconds'_
+* <a id="seconds-show-for"></a>**Секунды показываются в течении, в секундах**<br>
+Выберите сколько времени в секундах будут показываться текущее значение секунд, либо выберите переключение в обычный режим с помощью встряхивания.<br>
+_опцию невозможно редактировать, если [_Действие на встряхивание часами_](#pebble-shake) НЕ выставлено в 'Показывать секунды'_<br>
+_По-умолчанию '15 секунд'_
 
-* <a id="week-starts-on"></a>**Week starts on...**<br>
-Choose your first day of a week between Sunday and Monday.<br>
-_Default is Monday_
+* <a id="week-starts-on"></a>**Неделя начинается с...**<br>
+Ваша неделя начинается с воскресенья или понедельника?<br>
+_По-умолчанию: понедельник_
 
-* <a id="date-format"></a>**Date format**<br>
-Choose Date field format. Alailable options are 
+* <a id="date-format"></a>**Формат даты**<br>
+Выберите формат даты. Можно выбрать следующие варианты:  
    * '2017.12.31'
    * '31.12.2017'
-   * 'december 31, 2017'
-<br>_Default is '2017.12.31'_
+   * '31 декабря 2017'
+<br>_По-умолчанию '2017.12.31'_
 
-* <a id="date-separator"></a>**Date separator**<br>
-Choose date separator symbol in a date field if one of the first two options is selected in a prevoius option. Available options are
+* <a id="date-separator"></a>**Разделитель**<br>
+Можно выбрать разделитель полей при отображении даты. Можно выбрать следующие варианты:
    * '.' e.g. 2017.12.31
    * ',' e.g. 2017,12,31
    * '-' e.g. 2017-12-31
    * '/' e.g. 2017/12/31
-<br>_Default is '.'_
+<br>_По-умолчанию '.'_
 
-* <a id="enable-qt"></a>**Enable 'Quiet Time'**<br>
-_This option is available only on Pebble Classic and Pebble Steel Classic, or Aplite platform._ Main goal of this option is to disable all notification during Quet Time. In general, Pebble has support for Quiet time in all watches, but there is a bug on Aplite platform - Quiet time is always off on it. So, if you want to disable any vibration during Quiet time caused by this watchface and you see this option - enable it and set preferred time period. Vibration settings are placed below.<br>
-_Default is 'enabled'_
+* <a id="enable-qt"></a>**Включить функцию 'Тихий час'**<br>
+_Эта опция отображается только на часах Pebble Classic и Pebble Steel Classic, или платформа Aplite._ <br>
+'Тихий час' - это такой период времени, когда часы не реагируют на уведомления. Проще говоря, в течении 'Тихого часа' часы не вибрируют. Данная опция доступна на всех моделях часов Pebble. К сожалению, на часах платформы Aplite присутствует ошибка - эта функция просто не работает и считается, что эта функция выключена. По этой причине и появилась эта настройка, и если вы хотите, чтобы часы не вибрировали из-за событий, вызванных данным циферблатом, то включите эту опцию и укажите период времени в полях ниже, когда эта функция будет работать. Увы, но эта опция не действует на внешние события (смс, звонки).<br>
+_По-умолчанию 'включено'_
 
-* <a id="qt-start"></a>**start at:**
-* <a id="qt-end"></a>**end at:**<br>
-_These options are available only on Pebble Classic and Pebble Steel Classic, or Aplite platform._<br>
-_You can't edit these options if "Enable 'Quiet Time'" is disabled._<br>
-Start and End time for Quiet Time period.<br>
-_Default is from 23:00 till 6:30_
+* <a id="qt-start"></a>**начало с:**
+* <a id="qt-end"></a>**окончание в:**<br>
+_Эта опция отображается только на часах Pebble Classic и Pebble Steel Classic, или платформа Aplite._ <br>
+_Вы не можете изменять эти поля, если функция  "Включить функцию 'Тихий час'" выключена._<br>
+Начало и окончание периода 'Тихий час'<br>
+_По-умолчанию с 23:00 до 6:30_
 
-## <a id="calendar-settings"></a>Calendar settings
-* <a id="weeks-view"></id>**Weeks view**<br>
+## <a id="calendar-settings"></a>Настройка календаря
+* <a id="weeks-view"></id>**Показывать недели**<br>
+Выберите, какие недели будут показываться в календарной сетке. Можно выбрать следующие варианты:
 Choose what weeks are displayed in a calendar grid. Available options are:
-   * 2 previous weeks, current
-   * prevoius, current, next
-   * current, next 2 weeks<br>
-_Default is 'prevoius, current, next'_
+   * две предыдущие, текущая
+   * предыдущая, текущая, следующая
+   * текущая, две следующие<br>
+_По-умолчанию 'предыдущая, текущая, следующая'_
 
-* <a id="curr-week-day-mark">**Mark current day of a week with**<br>
-You can mark current week of a day with 'bold font' and display it with inverted colors - text will draw with current backgroud color, and background will have current font color.<br>
-_Default are 'bold' is set, 'inverted' is not set_
+* <a id="curr-week-day-mark">**Выделять текущий день недели*<br>
+Можно выделить текущий день недели жирным шрифтом и/или инвертированным цветом - текст будет отрисован цветом фона, а фон - цветом шрифта.<br>
+_По-умолчанию 'выделять жирным' включено, 'инвертированным цветом' выключено_
 
-* <a id="curr-day-mark">**Mark current day with**<br>
-You can mark current day with 'bold font' and display it with inverted colors - text will draw with current backgroud color, and background will have current font color.<br>
-_Default are 'bold' is not set, 'inverted' is set_
+* <a id="curr-day-mark">**Выделять текущий день**<br>
+Можно выделить текущий день жирным шрифтом и/или инвертированным цветом - текст будет отрисован цветом фона, а фон - цветом шрифта.<br>
+_По-умолчанию 'выделять жирным' выключено, 'инвертированным цветом' включено_
 
-* <a id="reduce-font">**Reduce font size for other days**<br>
-If enabled, other days except current day will be displayed with smaller font.
-_Default is disabled_
+* <a id="reduce-font">**Уменьшать шрифт для дней, кроме сегодняшнего**<br>
+Когда данная опция включена, то все дни, кроме текущего будут отображаться уменьшенным шрифтом.
+_По-умолчанию выключено_
 
-## <a id="weather-configuration"></a>Weather configuration
-* <a id="weather-provider"></a>**Weather provider**<br>
-Choose weather provider. Available options are:
-   * disabled - no weather at all
-   * Openweathermap - weather will be fetched from this openweathermap.org<br>
-_You must have internet access on your phone to get weather_.
-_Default is 'disabled'_
+## <a id="weather-configuration"></a>Настройка погоды
+* <a id="weather-provider"></a>*Поставщик погоды**<br>
+Выберите поставщика погоды. Доступны следующие варианты:
+   * отключён - полностью отключается показ погоды
+   * Openweathermap - погода будет запрашиваться с сайта openweathermap.org<br>
+_У вас должен быть доступ к сети Интернет с телефона_.
+_По-умолчанию 'отключён'_
 
-* <a id="api-key"></a>**API Key**<br>
-_This option is visible if 'Weather provider' is not 'disabled'._<br>
-Put your API key from Openweathermap.org site. Get your own API key at <a href='http://home.openweathermap.org/users/sign_up'>OpenWeatherMap site</a> for free.<br>
-_Default is emtpy._
+* <a id="api-key"></a>**API-ключ**<br>
+_Опция видна только если 'Поставщик погоды' не находится в состоянии 'отключен'._<br>
+Вставьте в данное поле API-ключ, который вы получили на сайте Openweathermap.org site. Чтобы бесплатно получить свой API-ключ, перейдите на <a href='http://home.openweathermap.org/users/sign_up'>сайт OpenWeatherMap</a>.<br>
+_По-умолчанию пустое поле._
 
-* <a id="location-type"></a>**Get weather location by:**<br>
-Get location for weather request from your smartphone's GPS, or by city ID code.<br>
-**pros**:<br>
-   * With GPS you will always receive actual weather for your current location.<br>
-**cons**:<br>
-   * Getting your location by GPS drain little more battery power from your smartphone.
-   * Getting location by GPS may take lot of time on some smartphones.<br>
-GPS is recommended option in general case. If you have troubles with getting your location by GPS, try 'city ID' option.
-_Default is 'GPS'_
+* <a id="location-type"></a>**Определять местоположение для показа погоды через:**<br>
+Выберите, что использовать для определения местоположения для получения погоды - GPS на вашем смартфоне или код города.
+<br>
+**За GPS**:<br>
+   * Используя GPS, вы всегда будете получать актуальных прогноз для вашего текущего местоположения<br>
+**Против GPS**:<br>
+   * Определение местоположения влечёт за собой дополнительных расход заряда батареи на вашем смартфоне
+   * Определение местоположения может занимать продолжительное время на некоторых смартфонах<br>
+В общем случае рекомендуется использовать GPS и переключаться на использование кода города при возникновении проблем.<br>
+_По-умолчанию 'GPS'_
 
-* <a id="city-id"></a>**city ID**<br>
-_This option is visible if 'Weather provider' is not 'disabled' and 'Location type' is set to 'City ID'._<br>
-Steps to get your city's ID:
-1. Go to the Openweathermap [search page](http://openweathermap.org/find)
-2. Type in the search field name of your city, e.g. Washington, and press Search button;
-3. Search result may contains several items. Find proper one and click on its name.
-4. A new page will be opened. Look at URL in the address bar. It looks like http://openweathermap.org/city/XXXXXXXX, where XXXXXXXX - is the city id, that you are looking for.<br>
-_Default is empty._
+* <a id="city-id"></a>**Код города**<br>
+_Опция видна только если 'Поставщик погоды' не находится в состоянии 'отключен' и ' and 'Определять местоположение для показа погоды через:' выставлено в значение 'Код города'._<br>
+Инструкция по получению кода города:
+1. Перейти на [страницу поиска](http://openweathermap.org/find) сайта Openweathermap
+2. В появившемся поле ввести название своего населённого пункта на латинице, желательно по-английски, например Moscow, и нажать кнопку Search;
+3. Обычно результаты поиска содержат несколько наименований. Найдите именно ваш населённый пункт (например, в США тоже есть город Moscow). Нажмите на ссылку в имени.
+4. Откроется новая вкладка. Посмотрите на ссылку в адресной строке. Она будет иметь вид http://openweathermap.org/city/XXXXXXXX, где XXXXXXXX - и есть искомый код города<br>
+_По-умолчанию пусто._
 
-* <a id="weather-update-period"></a>**Update period**<br>
-How often weather update requests are made. Available options are avery 15 mins or 30 mins or 1 hour or 3 hours.<br>
-_Default is '15 mins'_
+* <a id="weather-update-period"></a>**Период обновления**<br>
+Как часто посылать запросы за обновлёнными погодными данными. Доступные варианты - каждые 15, 30 минут, 1 или 3 часа.<br>
+_По-умолчанию '15 минут'_
 
-* <a id="weather-units"></a>**Weather units**
-Choose your favourite weather units. Available options are:
-   * Fahrenheit
-   * Celsius
-   * Kelvin<br>
-_Default_ is 'Celsius'
+* <a id="weather-units"></a>**Показывать температуру в**
+Единицы измерения температуры. Доступные варианты:
+   * Фаренгейты
+   * Цельсии
+   * Кельвины<br>
+_По-умолчанию: Цельсии
 
-* <a id="forecast-type"></a>**Forecast type**
-You can choose forecast type or disable forecast at all. Available options are:
-   * disable - no forecast
-   * 3 hours forecast - four forecasts with 3 hours periods.
-   * 6 hours forecast - four forecasts with 6 hours periods.<br>
-For example: Now is 16.25, or 4.25PM. 3-hours foreacast will show weather for 18.00(6.00PM), 21:00(9.00PM), 00:00(0:00AM) and 03:00. 6-hours forecast will show for 18.00, 0:00, 6:00, 12:00.<br>
-_Default is '3 hours'_   
+* <a id="forecast-type"></a>**Тип прогноза**
+Можно выбрать тип прогноза или выключить получение прогноза совсем. Доступны следующие варианты:
+   * отключён - не запрашивать прогноз погоды
+   * 3х часовой прогноз - четыре прогноза с трёхчасовым интервалом.
+   * 6ти часовой прогноз - четыре прогноза с шестичасовым интервалом<br>
+Например: Текущее время 16.25. 3х часовой прогноз покажет предполагаемую погоду на 18.00, 21:00, 00:00 и 03:00. 6ти часовой прогноз покажет предполагаемую погоду на 18.00, 0:00, 6:00, 12:00 часов.<br>
+_По-умолчанию '3х часовой'_   
 
-* <a id="switch-back-forecast"></a>**Show forecast window, in seconds**<br>
-_You can't edit this option if forecast is disabled'_<br>
-If you choose your shake action to 'view forecast', a forecast window will show. Here you can specify how long if will be show before automatically switched back to time and calendar view. Or you can set to switch back only by watch shake.
-Avalable options are: 'manual switch', 15, 20, 25, 30, 45 seconds.<br>
-_Default is '15 seconds'_
+* <a id="switch-back-forecast"></a>**Показывать прогноз в течении, в секундах**<br>
+_Эту опцию нельзя редактировать, если 'Тип прогноза' выставлен в 'отключен'_<br>
+Если вы выбрали 'Показ прогноза погоды' в качестве реакции на встряхивание часами, то будет показано окно с подробным прогнозом погоды в течении выбранного периода времени, либо отключить автоматическое переключение. В любом случае переключение на предыдущее состояние осуществляется простым встряхиванием. Доступные варианты: 'вручную', 15, 20, 25, 30, 45 секунд"<br>
+_По-умолчанию: 15 секунд_
 
-## <a id="vibration-settings"></a>Vibration settings
-* <a id="vibe-qt"></a>**Vibe during Quiet Time**<br>
-Vibrate even during quiet time.<br>
-_Default is disabled_
-* <a id="vibe-charging"></a>**Vibe during Pebble charging**<br>
-Vibrate while Pebble attached to charging cable.<br>
-_Default is disabled_
-* <a id="vibe-connect"></a>**Vibe on phone connect**<br>
-Vibrate when Pebble connects to your smartphone via bluetooth<br>
-_Default is enabled_
-* <a id="vibe-disconnect"></a>**Vibe on phone disconnect**
-Vibrate when Pebble disconnects from your smartphone via bluetooth<br>
-_Default is enabled_
-* <a id="vibe-periodic"></a>**Periodic Vibration**<br>
-Enable periodic vibration. Available periods are:
-   * every 15 min - every hour at beginning, 15, 30 and 45 min of a hour
-   * every 30 min - at the beginning of a hour and at 30 min of a hour.
-   * every hour
-   * every 3 hour - 00.00, 03.00, 06.00, 09.00 and etc.<br>
-_Default is on, every hour_
+## <a id="vibration-settings"></a>Настройки вибрации
+* <a id="vibe-qt"></a>**Вибрировать в 'Тихий час'**<br>
+Вибрировать в 'Тихий час'.<br>
+_По-умолчанию выключено_
+* <a id="vibe-charging"></a>**Вибрировать, пока часы заряжаются**<br>
+Вибрировать, если часы подключены к зарядному кабелю<br>
+_По-умолчанию выключено_
+* <a id="vibe-connect"></a>**Вибрировать при соединении часов с телефономt**<br>
+Вибрировать, когда часы соединяются со смартфоном по bluetooth<br>
+_По-умолчанию включено_
+* <a id="vibe-disconnect"></a>**Вибрировать при потере связи с телефоном**
+Вибрировать, когда часы теряют связь со смартфоном по bluetooth<br>
+_По-умолчанию включено_
+* <a id="vibe-periodic"></a>**Периодическая вибрация**<br>
+Включить периодическую вибрацию. Доступны следующие варианты:
+   * каждые 15 минут - вибрировать каждый 15 минут часа - в начале, в 15, 30 и 45 минут
+   * каждые 30 минут - вибрировать каждые 30 минут часа -в начале и в 30 минут.
+   * каждый час
+   * каждые 3 часа - в 00.00, 03.00, 06.00, 09.00 и так далее.<br>
+_По-умолчанию включено, вибрировать каждый час_
