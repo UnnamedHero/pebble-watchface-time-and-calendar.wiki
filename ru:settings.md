@@ -2,7 +2,7 @@
 Здесь находится описание всех настроек циферблата.
 
 ***
-[[Читать на русском]](https://github.com/UnnamedHero/pebble-watchface-time-and-calendar/wiki/ru:Home)
+[ [[Read in English|en:settings]] ]
 ***
 ## Содержание
 * [Настройки внешнего вида](#interface-settings)
