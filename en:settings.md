@@ -74,7 +74,7 @@ Choose your first day of a week between Sunday and Monday.<br>
 _Default is Monday_
 
 * <a id="date-format"></a>**Date format**<br>
-Choose Date field format. Alailable options are 
+Choose Date field format. Available options are 
    * '2017.12.31'
    * '31.12.2017'
    * 'december 31, 2017'
