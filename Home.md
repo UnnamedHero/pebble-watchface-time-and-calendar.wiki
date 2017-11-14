@@ -33,12 +33,13 @@
    * [Weather units](#weather-units)
    * [Forecast type](#forecast-type)
    * [Show forecast window, in seconds](#switch-back-forecast)
-* [Vibration settings]
-   * [Vibe during Quiet Time]
-   * [Vibe during Pebble charging]
-   * [Vibe on phone connect]
-   * [Vibe on phone disconnect]
-   * [Periodic Vibration]
+* [Vibration settings](#vibration-settings)
+   * [Vibe during Quiet Time](#vibe-qt)
+   * [Vibe during Pebble charging](#vibe-charging)
+   * [Vibe on phone connect](#vibe-connect)
+   * [Vibe on phone disconnect](#vibe-disconnect)
+   * [Periodic Vibration](#vibe-periodic)
+
 ## <a id="interface-settings"></a>Interface settings
 
 * <a id="background-color"></a>**Background color**<br>
@@ -174,12 +175,26 @@ If you choose your shake action to 'view forecast', a forecast window will show.
 Avalable options are: 'manual switch', 15, 20, 25, 30, 45 seconds.<br>
 _Default is '15 seconds'_
 
-## Vibration settings
-* **Vibe during Quiet Time**
-* **Vibe during Pebble charging**
-* **Vibe on phone connect**
-* **Vibe on phone disconnect**
-* **Periodic Vibration**
+## <a id="vibration-settings"></a>Vibration settings
+* <a id="vibe-qt"></a>**Vibe during Quiet Time**<br>
+Vibrate even during quiet time.<br>
+_Default is disabled_
+* <a id="vibe-charging"></a>**Vibe during Pebble charging**<br>
+Vibrate while Pebble attached to charging cable.<br>
+_Default is disabled_
+* <a id="vibe-connect"></a>**Vibe on phone connect**<br>
+Vibrate when Pebble connects to your smartphone via bluetooth<br>
+_Default is enabled_
+* <a id="vibe-disconnect"></a>**Vibe on phone disconnect**
+Vibrate when Pebble disconnects from your smartphone via bluetooth<br>
+_Default is disabled_
+* <a id="vibe-periodic"></a>**Periodic Vibration**<br>
+Enable periodic vibration. Available periods are:
+   * every 15 min - every hour at beginning, 15, 30 and 45 min of a hour
+   * every 30 min - at the beginning of a hour and at 30 min of a hour.
+   * every hour
+   * every 3 hour - 00.00, 03.00, 06.00, 09.00 and etc.<br>
+_Default is on, every hour_
 
 ***
 
