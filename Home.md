@@ -197,5 +197,3 @@ Enable periodic vibration. Available periods are:
 _Default is on, every hour_
 
 ***
-
-* [How to get city id from Openweathermap.org?](https://github.com/UnnamedHero/pebble-watchface-time-and-calendar/wiki/openweathermap_city_id_en)
