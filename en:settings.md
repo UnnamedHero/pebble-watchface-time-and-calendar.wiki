@@ -1,4 +1,4 @@
-#Settings.
+# Settings.
 Here you can get info about watchface settings.
 
 ***
