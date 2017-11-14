@@ -1,5 +1,10 @@
 # Welcome to the **pebble-watchface-time-and-calendar** FAQ!
 
+***
+[ [[Читать по-русски|ru:Home]] ]
+***
+
+
 * Q: **Where can I get any help about watchface settings?**<br>
 A: All settings are described [[here|en:settings]]
 <br>
