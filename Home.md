@@ -1,8 +1,12 @@
 # Welcome to the **pebble-watchface-time-and-calendar** FAQ!
 
+* Q: **Where can I get any help about watchface settings?**<br>
+A: All settings are described [[here|en:settings]]
+<br>
+
 * Q: **How can I enable weather?**<br>
-A:
-1. You need an internet access on your smartphone. In common case it uses about 300-400Kb every day, up to 1-2Mb.
+A: Please, follow this guide:
+1. You need an internet access on your smartphone. In common case it uses about 300-400Kb every day, up to 1-2Mb.<br>
 2. At this momemt weather data is fetched from [openweathermap.org](http:/openweathermap.org). You need to get your own API key. It is free. You can get [here](http://home.openweathermap.org/users/sign_up).
 3. Open watchface settings, scroll down to Weather configuration, set 'Weather provider' to 'OpenWeatherMap'.
 4. Scroll down to 'API key' field and paste your key into it.
@@ -10,6 +14,4 @@ A:
 6. Scroll down to a 'Save settings' button and press it.
 7. Wait for a while. If everithng is OK, you will see weather on main screen on the left near current time.
 
-* Q: **Where can I get any help about watchface settings?**<br>
-A: All settings are described [[here|en:settings]]
 ***
