@@ -188,7 +188,7 @@ Vibrate when Pebble connects to your smartphone via bluetooth<br>
 _Default is enabled_
 * <a id="vibe-disconnect"></a>**Vibe on phone disconnect**
 Vibrate when Pebble disconnects from your smartphone via bluetooth<br>
-_Default is disabled_
+_Default is enabled_
 * <a id="vibe-periodic"></a>**Periodic Vibration**<br>
 Enable periodic vibration. Available periods are:
    * every 15 min - every hour at beginning, 15, 30 and 45 min of a hour
