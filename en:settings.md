@@ -31,7 +31,10 @@ Here you can get info about watchface settings.
    * [Mark current day with](#curr-day-mark)
    * [Reduce font size for other days](#reduce-font)
 * [Health configuration](#health-configuration)
-   * [Weather provider](#weather-provider)
+   * [Show health activity instead of current date
+](#health-show)
+   * [Left bar item](#bar-item)
+   * [Right bar item](#bar-item)
 * [Weather configuration](#weather-configuration)
    * [Weather provider](#weather-provider)
    * [API Key](#api-key)
@@ -55,6 +58,21 @@ Backgroud color setting allow to set background color.<br>_Default is black_.
 
 * <a id="font-color"></a>**Font color**<br>
 Font color settings allow to set color to every drawn element - fonts, signes, lines. Gurus of meditation can choose same color for Background and Font.<br>_Default is white_.
+
+* <a id="shift-color"></a>**Use different colors on specified time**<br>
+Enable this options to change font and background color during specified period.<br>_Default is disabled_.
+
+   * <a id="shift-color-start-at"></a>**start at**<br>
+   Start color shift period at.
+
+   * <a id="shift-color-end-at"></a>**end at**<br>
+   Finish color shift period at.
+
+   * <a id="shift-color-background"></a>**shift background color**<br>
+   Specify background color.
+
+   * <a id="shift-color-font"></a>**shift font color**<br>
+   Specify font color.
 
 * <a id="pebble-shake"></a>**Action on Pebble shake**<br>
 Accelerometer is the only way to register actions from users for watchfaces. You can shake your watch and see weather forecast (if enabled in settings below), or show seconds, or choose no reaction at all. Shake your watch again to return to a previous state.<br>_Default is 'do nothong'_.
@@ -125,6 +143,17 @@ _Default are 'bold' is not set, 'inverted' is set_
 * <a id="reduce-font">**Reduce font size for other days**<br>
 If enabled, other days except current day will be displayed with smaller font.
 _Default is disabled_
+
+## <a id="health-configuration"></a>Health configuration
+* <a id="health-show"></a>**Show health activity instead of current date**<br>
+Show health metrics provided by your smartwatch. _Not available on Pebble classic._<br>
+_Default is disabled_
+   * <a id="bar-item"></a>**Left/Right bar options**<br>
+   Available options are:
+      * steps - show steps count
+      * distance, meters - distance in meters
+      * distance, feet - distance in feet
+      * calories - number of calories burned while active
 
 ## <a id="weather-configuration"></a>Weather configuration
 * <a id="weather-provider"></a>**Weather provider**<br>
